@@ -4,4 +4,4 @@
 :HL["../assets/images/f6964a4ebee0a66b.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"redizayn-prezentatsii","s":["_not-found","_global-error","about","robots.txt","sitemap.xml"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"IawPlYdXNpcmmSh6-BJfr","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"amulE3SXARZLWR726qcah","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
