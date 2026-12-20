@@ -1,0 +1,10 @@
+:HL["/pitchpacket-demo/_next/static/css/6fce9cf0edab37e6.css","style"]
+:HL["/pitchpacket-demo/assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["./css/site.f7de16f8718b.css","style"]
+:HL["./guide/guide.css","style"]
+:HL["./assets/images/f3ce1e25fff3cee0.svg","image"]
+:HL["./assets/images/4b62028921988974.webp","image",{"fetchPriority":"high"}]
+:HL["./assets/images/4d22764107fed949.webp","image",{"fetchPriority":"high"}]
+:HL["./assets/images/7c084f3bdc45a7a1.webp","image",{"fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"IawPlYdXNpcmmSh6-BJfr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

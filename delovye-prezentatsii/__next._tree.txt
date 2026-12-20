@@ -1,0 +1,7 @@
+:HL["/pitchpacket-demo/assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["../css/pages.737c6df9016a.css","style"]
+:HL["../assets/images/f3ce1e25fff3cee0.svg","image"]
+:HL["../assets/images/c2852d2dc5107e7f.webp","image",{"fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"delovye-prezentatsii","s":["_not-found","_global-error","about","robots.txt","sitemap.xml"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"IawPlYdXNpcmmSh6-BJfr","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

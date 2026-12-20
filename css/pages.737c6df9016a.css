@@ -1,0 +1,626 @@
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-3646889fdc9f.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-396ea0e6409c.woff2) format('woff2');
+  unicode-range: U+0490-0491, U+04B0-04B1;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-0d82d7e097f9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-b654fc098434.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-signs-core-0cd399bba7.woff2) format('woff2');
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-89cdf242c8e8.woff2) format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0181, U+0186, U+018A, U+018E-0190, U+0197-0199, U+019D, U+01A0-01A1, U+01AF-01B0, U+01B3-01B4, U+01CD-01DD, U+01E2-01E3, U+01E6-01E7, U+01EA-01EB, U+01FC-01FF, U+0218-021B, U+0232-0233, U+0237, U+0245, U+0253-0254, U+0257, U+0259, U+025B, U+0268, U+0272, U+028C, U+02C7, U+02DD, U+0304, U+0308, U+1E04-1E05, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E2B, U+1E32-1E3B, U+1E40-1E49, U+1E56-1E5F, U+1E62-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E88-1E89, U+1E8C-1E8F, U+1E92-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A6, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC, U+20BF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-lat-core-8ec80ae688.woff2) format('woff2');
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+2013-2014, U+2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2191, U+2193, U+2212;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-c9aa44475c62.woff2) format('woff2');
+  unicode-range: U+000D, U+00A1-00A5, U+00A7-00A8, U+00AA, U+00AE-00AF, U+00B1-00B4, U+00B6, U+00B8-00BA, U+00BC-00D6, U+00D8-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+2002, U+2009, U+200B, U+2018, U+201A, U+201E, U+2032-2033, U+2039-203A, U+2044, U+2122, U+FEFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-3646889fdc9f.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-396ea0e6409c.woff2) format('woff2');
+  unicode-range: U+0490-0491, U+04B0-04B1;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-0d82d7e097f9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-b654fc098434.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-signs-core-0cd399bba7.woff2) format('woff2');
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-89cdf242c8e8.woff2) format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0181, U+0186, U+018A, U+018E-0190, U+0197-0199, U+019D, U+01A0-01A1, U+01AF-01B0, U+01B3-01B4, U+01CD-01DD, U+01E2-01E3, U+01E6-01E7, U+01EA-01EB, U+01FC-01FF, U+0218-021B, U+0232-0233, U+0237, U+0245, U+0253-0254, U+0257, U+0259, U+025B, U+0268, U+0272, U+028C, U+02C7, U+02DD, U+0304, U+0308, U+1E04-1E05, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E2B, U+1E32-1E3B, U+1E40-1E49, U+1E56-1E5F, U+1E62-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E88-1E89, U+1E8C-1E8F, U+1E92-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A6, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC, U+20BF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-lat-core-8ec80ae688.woff2) format('woff2');
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+2013-2014, U+2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2191, U+2193, U+2212;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-c9aa44475c62.woff2) format('woff2');
+  unicode-range: U+000D, U+00A1-00A5, U+00A7-00A8, U+00AA, U+00AE-00AF, U+00B1-00B4, U+00B6, U+00B8-00BA, U+00BC-00D6, U+00D8-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+2002, U+2009, U+200B, U+2018, U+201A, U+201E, U+2032-2033, U+2039-203A, U+2044, U+2122, U+FEFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-3646889fdc9f.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-396ea0e6409c.woff2) format('woff2');
+  unicode-range: U+0490-0491, U+04B0-04B1;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-0d82d7e097f9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-b654fc098434.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-signs-core-0cd399bba7.woff2) format('woff2');
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-89cdf242c8e8.woff2) format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0181, U+0186, U+018A, U+018E-0190, U+0197-0199, U+019D, U+01A0-01A1, U+01AF-01B0, U+01B3-01B4, U+01CD-01DD, U+01E2-01E3, U+01E6-01E7, U+01EA-01EB, U+01FC-01FF, U+0218-021B, U+0232-0233, U+0237, U+0245, U+0253-0254, U+0257, U+0259, U+025B, U+0268, U+0272, U+028C, U+02C7, U+02DD, U+0304, U+0308, U+1E04-1E05, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E2B, U+1E32-1E3B, U+1E40-1E49, U+1E56-1E5F, U+1E62-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E88-1E89, U+1E8C-1E8F, U+1E92-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A6, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC, U+20BF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-lat-core-8ec80ae688.woff2) format('woff2');
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+2013-2014, U+2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2191, U+2193, U+2212;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-c9aa44475c62.woff2) format('woff2');
+  unicode-range: U+000D, U+00A1-00A5, U+00A7-00A8, U+00AA, U+00AE-00AF, U+00B1-00B4, U+00B6, U+00B8-00BA, U+00BC-00D6, U+00D8-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+2002, U+2009, U+200B, U+2018, U+201A, U+201E, U+2032-2033, U+2039-203A, U+2044, U+2122, U+FEFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-3646889fdc9f.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-396ea0e6409c.woff2) format('woff2');
+  unicode-range: U+0490-0491, U+04B0-04B1;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-0d82d7e097f9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-b654fc098434.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-signs-core-0cd399bba7.woff2) format('woff2');
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-89cdf242c8e8.woff2) format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0181, U+0186, U+018A, U+018E-0190, U+0197-0199, U+019D, U+01A0-01A1, U+01AF-01B0, U+01B3-01B4, U+01CD-01DD, U+01E2-01E3, U+01E6-01E7, U+01EA-01EB, U+01FC-01FF, U+0218-021B, U+0232-0233, U+0237, U+0245, U+0253-0254, U+0257, U+0259, U+025B, U+0268, U+0272, U+028C, U+02C7, U+02DD, U+0304, U+0308, U+1E04-1E05, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E2B, U+1E32-1E3B, U+1E40-1E49, U+1E56-1E5F, U+1E62-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E88-1E89, U+1E8C-1E8F, U+1E92-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A6, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC, U+20BF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-lat-core-8ec80ae688.woff2) format('woff2');
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+2013-2014, U+2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2191, U+2193, U+2212;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-c9aa44475c62.woff2) format('woff2');
+  unicode-range: U+000D, U+00A1-00A5, U+00A7-00A8, U+00AA, U+00AE-00AF, U+00B1-00B4, U+00B6, U+00B8-00BA, U+00BC-00D6, U+00D8-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+2002, U+2009, U+200B, U+2018, U+201A, U+201E, U+2032-2033, U+2039-203A, U+2044, U+2122, U+FEFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-3646889fdc9f.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-396ea0e6409c.woff2) format('woff2');
+  unicode-range: U+0490-0491, U+04B0-04B1;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-0d82d7e097f9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-b654fc098434.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-signs-core-0cd399bba7.woff2) format('woff2');
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-89cdf242c8e8.woff2) format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0181, U+0186, U+018A, U+018E-0190, U+0197-0199, U+019D, U+01A0-01A1, U+01AF-01B0, U+01B3-01B4, U+01CD-01DD, U+01E2-01E3, U+01E6-01E7, U+01EA-01EB, U+01FC-01FF, U+0218-021B, U+0232-0233, U+0237, U+0245, U+0253-0254, U+0257, U+0259, U+025B, U+0268, U+0272, U+028C, U+02C7, U+02DD, U+0304, U+0308, U+1E04-1E05, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E2B, U+1E32-1E3B, U+1E40-1E49, U+1E56-1E5F, U+1E62-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E88-1E89, U+1E8C-1E8F, U+1E92-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A6, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC, U+20BF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-lat-core-8ec80ae688.woff2) format('woff2');
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+2013-2014, U+2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2191, U+2193, U+2212;
+}
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 112.5%;
+  font-display: swap;
+  src: url(../assets/fonts/tiktok-sans-c9aa44475c62.woff2) format('woff2');
+  unicode-range: U+000D, U+00A1-00A5, U+00A7-00A8, U+00AA, U+00AE-00AF, U+00B1-00B4, U+00B6, U+00B8-00BA, U+00BC-00D6, U+00D8-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+2002, U+2009, U+200B, U+2018, U+201A, U+201E, U+2032-2033, U+2039-203A, U+2044, U+2122, U+FEFF;
+}
+
+.entry-feedback {
+  width:min(480px, calc(100% - 32px)); max-height:calc(100dvh - 32px); padding:clamp(20px,5vw,36px);
+  border:0; border-radius:24px; color:#152036; background:#f9fbff;
+  font-family:'TikTok Sans','Segoe UI',sans-serif; overscroll-behavior:contain;
+}
+.entry-feedback::backdrop { background:#0b153980; backdrop-filter:blur(8px); }
+body:has(.entry-feedback[open]) { overflow:hidden; }
+.entry-feedback h2 { margin:0 40px 8px 0; font-size:clamp(1.6rem,6vw,2.2rem); line-height:1.04; letter-spacing:-.045em; }
+.entry-feedback-stage { margin:0 0 18px; color:#214fbd; font-weight:600; }
+.entry-feedback-close {
+  position:absolute; right:14px; top:14px; width:38px; height:38px; border:0;
+  border-radius:50%; color:#152036; background:#e9eef8; font:500 1.5rem/1 sans-serif; cursor:pointer;
+}
+.entry-feedback form,.entry-feedback label { display:grid; gap:7px; }
+.entry-feedback form { gap:14px; }
+.entry-feedback :is(input,textarea) {
+  width:100%; min-width:0; min-height:44px; padding:10px 12px; color:#152036; background:#fff;
+  border:1px solid #aeb9ce; border-radius:11px; font:inherit;
+}
+.entry-feedback textarea { min-height:90px; resize:vertical; }
+.entry-feedback :is(input,textarea,button):focus-visible { outline:2px solid #214fbd; outline-offset:2px; }
+.entry-feedback-submit { min-height:44px; border:0; border-radius:999px; background:#214fbd; color:#fff; font:600 1rem 'TikTok Sans','Segoe UI',sans-serif; cursor:pointer; }
+.entry-feedback-note,.entry-feedback-status { margin:0; color:#465570; font-size:.875rem; }
+.entry-feedback-status:empty { display:none; }
+
+.entry-feedback-trap{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.entry-feedback-privacy{font-size:.875rem;line-height:1.35}.entry-feedback-privacy[hidden]{display:none}
+.entry-feedback label.entry-feedback-consent{display:flex;align-items:flex-start;gap:.55rem}
+.entry-feedback .entry-feedback-consent input{inline-size:1rem;block-size:1rem;flex:none;margin:.13rem 0 0;padding:0;accent-color:#174cec}
+.entry-feedback-privacy a{display:inline;color:inherit;text-decoration:underline;text-underline-offset:.14em}.entry-feedback-privacy a[hidden]{display:none}
+
+*{box-sizing:border-box}
+:root{--blue:#214fbd;--ink:#191c23;--line:#c8cbd1;--r:clamp(22px,2.4vw,48px);font:500 16px/1.35 'TikTok Sans','Segoe UI',sans-serif;color:var(--ink);background:#e9e9e9}
+body,h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;cursor:pointer;border:none}
+:focus-visible{outline:3px solid #477fee;outline-offset:4px}
+.wrap{width:min(91%,1720px);margin:auto}
+.bar,nav,.actions,.action,.controls{display:flex;align-items:center}
+.bar{justify-content:space-between;padding:clamp(18px,1.8vw,36px) 0}
+.bar img{display:block;width:clamp(145px,12vw,198px);height:auto}
+.bar nav,footer nav{gap:clamp(22px,3vw,60px);font-size:clamp(16px,1.13vw,22px)}
+.bar nav a:hover,.questions a,.formats a,em,small{color:var(--blue)}
+.order,.action,.tag{border-radius:100px;display:inline-flex;align-items:center;justify-content:center}
+.order{background:white;padding:.78em 1.4em;font-size:clamp(16px,1.08vw,21px)}
+.hero{display:grid;grid-template-columns:46% 52%;gap:2%;align-items:center;padding:clamp(42px,4vw,88px) 0 clamp(80px,9vw,162px)}
+.lead{padding:1vw 0}
+.tag,.action{background:var(--blue);color:white}
+.tag{font-size:clamp(14px,1vw,20px);padding:.48em 1.15em}
+h1,h2,h3,em,strong{font-weight:500;font-style:normal;text-wrap:balance}
+h1,h2,h3{letter-spacing:-.055em;line-height:1.02}
+h1{font-size:clamp(52px,5.77vw,109px);margin:.37em 0 .32em}
+em{display:block}
+p{font-size:clamp(18px,1.43vw,27px);letter-spacing:-.019em;line-height:1.38;color:#444b58;text-wrap:pretty}
+.lead p{max-width:35ch;padding-right:3%}
+.actions{margin-top:clamp(28px,3vw,60px);gap:1.6vw;flex-wrap:wrap}
+.action,strong{font-size:clamp(17px,1.28vw,25px)}
+.action{padding:1.03em 1.52em;gap:1.25em;letter-spacing:-.018em}
+.action span{transition:translate .25s}
+.action:hover span{translate:3px -3px}
+.action:hover,.tag[href]:hover{background:#123d9c}
+.order:hover{color:var(--blue)}
+.showcase{position:relative;isolation:isolate;border-radius:var(--r);overflow:hidden;background:linear-gradient(155deg,#1842a8,#396ddd 62%,#133fa9);padding:11% 8% 5%;color:white}
+.sky,.sky i{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.sky i{width:85%;height:34%;top:-10%;left:-24%;filter:blur(15px);opacity:.66;background:radial-gradient(ellipse 29% 42% at 36% 58%,#fff,transparent),radial-gradient(ellipse 31% 32% at 60% 48%,#deecff,transparent),radial-gradient(ellipse 47% 20% at 50% 67%,#adcaff,transparent)}
+.sky i:nth-child(2){inset:50% auto auto 50%;rotate:-18deg}
+.sky i:nth-child(3){inset:73% auto auto -40%;opacity:.4}
+.frame,.track,.rows img{border-radius:clamp(10px,1.05vw,24px);box-shadow:0 12px 37px #13275022;overflow:hidden}
+.frame,.track{position:relative;aspect-ratio:16/9;container-type:inline-size}
+.frame img,.track img,.rows img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:white}
+.draft{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0);padding:7%;font:4cqw/1.36 Arial,sans-serif;background:white;color:#1c2335}
+.draft h3{font:bold 5.3cqw/1.12 Arial,sans-serif;letter-spacing:-.04em}
+.draft ul{padding-left:1.2em;margin:1em 0}
+.draft li+li{margin-top:.45em}
+.divider{position:absolute;left:var(--pos);top:0;height:100%;width:3px;background:var(--blue);translate:-50%}
+.divider b{position:absolute;top:50%;left:50%;translate:-50% -50%;width:clamp(30px,8cqw,52px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font:500 clamp(20px,4cqw,30px) Arial;background:var(--blue);border:2px solid white}
+.frame input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.frame:has(:focus-visible),.track:focus-visible,.track:has(:focus-visible){outline:3px solid white;outline-offset:5px}
+.controls{justify-content:center;gap:14px;margin-top:5%;font-size:clamp(14px,1.07vw,21px);font-variant-numeric:tabular-nums}
+.controls button{min-height:44px;min-width:44px;background:white;color:var(--blue);border-radius:60px;padding:.56em 1.15em}
+.controls [data-step],.controls [data-split="50"]{padding:0;font:24px/1 Arial}
+.controls button:hover{background:#dce9ff}
+figcaption{text-align:center;font-size:clamp(13px,1vw,20px);margin-top:3%;color:white}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track a{flex:0 0 100%;scroll-snap-align:center;min-width:0}
+[data-zoom]{cursor:zoom-in}
+.static .controls,.static .draft,.static .divider,.static .frame input,.static footer .action{display:none}
+.static .track{scrollbar-width:auto}
+h2{font-size:clamp(42px,4.35vw,84px);max-width:22ch}
+.story h2{margin:.4em 0 .32em;max-width:26ch}
+.note{font-size:clamp(16px,1.22vw,22px);max-width:64ch}
+.rows{margin-top:clamp(34px,4vw,78px);display:grid;gap:clamp(16px,1.6vw,32px)}
+.rows article,.formats article{border-radius:var(--r);background:#f9f9f9;box-shadow:0 15px 50px #234d8b09;border:1px solid #ffffff99}
+.rows article{display:grid;grid-template-columns:52% 42%;gap:6%;padding:3.4%;align-items:center}
+.rows article:nth-child(even){grid-template-columns:42% 52%;background:#deeafe}
+.rows article:nth-child(even) a{order:2}
+.rows article:nth-child(3){background:#d6dde7}
+.rows a{position:relative}
+.rows a:after{content:'⤢';position:absolute;right:10px;bottom:10px;background:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font:23px Arial;box-shadow:0 2px 14px #0002}
+.rows a:hover:after{background:var(--blue);color:white}
+small{font-size:clamp(15px,1.3vw,24px);font-variant-numeric:tabular-nums}
+h3{font-size:clamp(32px,3vw,60px);margin:.48em 0}
+.questions,.formats,.related{margin-block:clamp(70px,8vw,150px)}
+.formats>div,.related,.questions{display:grid;grid-template-columns:1fr 1fr;gap:1.4vw}
+.formats>div{margin-top:36px}
+.formats article{padding:7%;display:flex;flex-direction:column;align-items:start}
+.formats h3{margin-top:0}
+.formats article+article{background:#deeafe}
+.formats p{margin-bottom:2em}
+.formats a,.questions a{font-size:clamp(17px,1.3vw,25px);display:inline-block;margin-top:auto}
+.questions{grid-template-columns:35% 1fr}
+.questions a{margin-top:20px}
+.questions a:hover,.formats a:hover,footer nav a:hover{text-decoration:underline}
+details{border-block-start:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;padding:1.05em 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:clamp(20px,1.75vw,32px);line-height:1.2;letter-spacing:-.03em;gap:24px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:1.25em;color:var(--blue)}
+details[open] summary:after{content:'−'}
+details p{padding:0 5% 1.4em 0}
+.related a{border-top:1px solid var(--line);font-size:clamp(26px,2.4vw,48px);padding-top:.6em;letter-spacing:-.045em}
+.related span{display:block;font-size:16px;letter-spacing:0;margin-bottom:12px;color:#525866}
+.related a:hover{color:var(--blue)}
+footer{border-radius:var(--r) var(--r) 0 0;background:var(--blue);color:white;padding-top:clamp(48px,5vw,110px)}
+footer p{color:#e1ebff;margin:20px 0 32px;max-width:42ch}
+footer .action{color:var(--blue);background:white}
+footer .action:hover{background:#e3edff}
+footer nav{margin-top:6vw;border-top:1px solid #ffffff55;padding-block:25px;flex-wrap:wrap}
+footer nav a:last-child{margin-left:auto}
+#zoom{width:96vw;max-width:1600px;max-height:100dvh;background:none;border:0;padding:0}
+#zoom::backdrop{background:#10182be6}
+#zoom img{width:100%;max-height:82dvh;object-fit:contain;display:block}
+#zoom form{text-align:right;margin-bottom:12px}
+#zoom button{width:44px;height:44px;border-radius:50%;font-size:26px;background:white}
+body:has(#zoom[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){
+  html,.track{scroll-behavior:smooth}
+  .sky i{animation:drift 12s ease-in-out infinite alternate}
+  @keyframes drift{to{translate:15% 6%}}
+  .action,.controls button,.order{transition:background .22s}
+}
+@media(max-width:1000px){
+  .bar nav{gap:18px;font-size:15px}
+  .hero{grid-template-columns:47% 51%}
+  h1{font-size:5.8vw}
+  .action{padding:16px 21px;gap:12px}
+  .actions{gap:15px}
+  .rows article,.rows article:nth-child(even){grid-template-columns:48% 48%;gap:4%}
+}
+@media(max-width:790px){
+  .bar{flex-wrap:wrap;row-gap:20px}
+  .bar nav{order:3;flex:0 0 100%;justify-content:space-between;font-size:clamp(13px,3.55vw,16px);gap:4px}
+  .bar img{width:clamp(119px,34vw,165px)}
+  .order{font-size:14px;padding:12px 16px}
+  .hero{grid-template-columns:100%;gap:32px;padding:28px 0 65px}
+  .lead{padding:0}
+  h1{font-size:clamp(39px,11.3vw,75px)}
+  .lead p{padding:0;max-width:42ch}
+  .actions{margin-top:23px;gap:12px}
+  .action,strong{font-size:clamp(15px,4vw,18px)}
+  .showcase{padding:9% 5% 6%}
+  .controls{gap:8px}
+  .controls button{padding-inline:13px}
+  h2{font-size:clamp(34px,8.5vw,56px)}
+  .rows article,.rows article:nth-child(even),.formats>div,.related,.questions{grid-template-columns:100%;gap:24px}
+  .rows article{padding:5% 5% 8%}
+  .rows article:nth-child(even) a{order:0}
+  .rows a:after{width:30px;height:30px;font-size:18px}
+  .rows h3{margin:.26em 0 .42em}
+  footer nav{font-size:14px;gap:16px}
+  footer nav a:last-child{margin-left:0}
+}
+@media(max-width:375px){.action{padding:14px 15px}.actions{gap:9px}.actions strong{font-size:14px}.controls{gap:4px}.controls button{padding-inline:9px}}
+
+.frame{--pos:0%}
+.frame:is([data-edge="0"],[data-edge="100"]) .divider{display:none}
+.compare .controls [aria-pressed=true]{background:#102e81;color:white}
+.thumbnails{display:flex;align-items:center;justify-content:center;max-width:74%;gap:5px}
+.controls .thumbnails button{padding:0;min-width:0;width:clamp(30px,3vw,60px);min-height:44px;background:transparent;transition:translate .2s,transform .2s}
+.thumbnails img{width:100%;height:auto;display:block;border-radius:4px;opacity:.65}
+.thumbnails button:hover{translate:0 -4px;transform:perspective(220px) rotateX(-8deg) scale(1.09)}
+.thumbnails button[aria-pressed=true] img{outline:2px solid white;outline-offset:2px;opacity:1}
+@media(min-width:1051px){
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(max-width:1050px){.thumbnails{display:none}}
+@media(max-width:430px){.lead p{font-size:17px}.bar nav a{padding:6px 0}.bar{row-gap:14px}}
+
+
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

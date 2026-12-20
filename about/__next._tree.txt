@@ -1,0 +1,8 @@
+:HL["/pitchpacket-demo/assets/fonts/tiktok-cyr-core-17b6f36a9f.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["../css/pages.737c6df9016a.css","style"]
+:HL["../assets/images/f3ce1e25fff3cee0.svg","image"]
+:HL["../assets/images/b5ac629e925a6572.webp","image"]
+:HL["../assets/images/a301b56d0331fe52.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"IawPlYdXNpcmmSh6-BJfr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
